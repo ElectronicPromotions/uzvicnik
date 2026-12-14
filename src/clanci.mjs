@@ -44,7 +44,7 @@ export const CLANCI = [
 /* ———————————————— DRUŠTVO ———————————————— */
 {
   id: 'prijevremena-penzija-fbih-2027-uslovi-muskarci-zene',
-  r: 'drustvo', z: 'ba', img: 'novac', foto: 'Ilustracija: Redakcija UZVIČNIK! (autorsko djelo portala)', alt: 'Ilustracija novca – prijevremena penzija u FBiH od 2027.',
+  r: 'drustvo', z: 'ba', img: 'foto:kovanice-u-ruci',
   h: 'Od 1. januara muškarci u FBiH ostaju bez prijevremene penzije, a ženama se uslovi pooštravaju',
   seo: 'Prijevremena penzija FBiH 2027: uslovi za muškarce i žene | UZVIČNIK!',
   d: 'Od 1. januara 2027. muškarci u Federaciji BiH više ne mogu ostvariti izuzetnu prijevremenu starosnu penziju. Ženama će trebati najmanje 60 godina života i 35 godina staža, a penzija ostaje trajno umanjena.',
@@ -109,7 +109,7 @@ export const CLANCI = [
 /* ———————————————— INSTITUCIJE ———————————————— */
 {
   id: 'niksic-optuznica-vrhovni-sud-fbih-spengavanje-poskok',
-  r: 'institucije', z: 'ba', img: 'dokumenti', foto: 'Ilustracija: Redakcija UZVIČNIK! (autorsko djelo portala)', alt: 'Ilustracija dokumenata – optužnica protiv premijera FBiH Nikšića',
+  r: 'institucije', z: 'ba', img: 'foto:sudijski-cekic',
   h: 'Optužnica protiv premijera Nikšića ponovo na stolu Vrhovnog suda FBiH: šta mu se stavlja na teret',
   seo: 'Optužnica protiv Nikšića ponovo pred Vrhovnim sudom FBiH | UZVIČNIK!',
   d: 'POSKOK je ispravio optužnicu protiv premijera FBiH Nermina Nikšića, ministra Rame Isaka i još pet osoba i ponovo je dostavio Vrhovnom sudu FBiH. Optužnica još nije potvrđena, a Nikšić i Isak odbacuju sve navode.',
@@ -270,7 +270,7 @@ export const CLANCI = [
 /* ———————————————— ZDRAVSTVO ———————————————— */
 {
   id: 'kantonalna-bolnica-bihac-anesteziolozi-odlazak-ljekara-usk',
-  r: 'zdravstvo', z: 'ba', img: 'foto:una-bihac',
+  r: 'zdravstvo', z: 'ba', img: 'foto:operaciona-sala',
   h: 'Bihaćka bolnica spala na pet anesteziologa, sindikat: otišlo dvadesetak specijalista',
   seo: 'Bolnica Bihać: odlaze ljekari, ostalo pet anesteziologa | UZVIČNIK!',
   d: 'Kantonalna bolnica u Bihaću ima još samo pet anesteziologa, a potrebno ih je oko 30. Prema sindikatima, otišlo je dvadesetak specijalista, Zavod zdravstvenog osiguranja blokirao je nove specijalizacije, a ugovor za decembar nije potpisan.',
@@ -346,7 +346,7 @@ export const CLANCI = [
 /* ———————————————— MIŠLJENJA ———————————————— */
 {
   id: 'komentar-izvjestaj-izvrsenje-budzeta-fbih-revizija',
-  r: 'misljenja', z: 'ba', img: 'parlament', foto: 'Ilustracija: Redakcija UZVIČNIK! (autorsko djelo portala)', alt: 'Ilustracija parlamenta – komentar o izvršenju budžeta FBiH',
+  r: 'misljenja', z: 'ba', img: 'foto:stubici-kovanica',
   h: 'Vlada koja revizorima nije predala izvještaj o budžetu duguje odgovor svakom poreskom obvezniku',
   seo: 'Komentar: izvještaj o izvršenju budžeta FBiH i revizija | UZVIČNIK!',
   d: 'Kada Vlada Federacije revizorima ne dostavi izvještaj o tome kako je potrošila budžet, ne izbjegava samo negativnu ocjenu. Izbjegava pitanje na koje građani imaju pravo da dobiju odgovor.',

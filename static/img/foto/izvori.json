@@ -35,18 +35,39 @@
     "licenca": "CC BY-SA 4.0",
     "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "una-bihac": {
-    "datoteka": "Una Beton, Bihac.jpg",
-    "opis": "Rijeka Una u Bihaću",
-    "autor": "Xzpx",
-    "licenca": "CC0 (javno dobro)",
-    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-  },
   "skolski-brod-jadran": {
     "datoteka": "Jadran saling ship.JPEG",
     "opis": "Školski brod „Jadran“ kod Tivta",
     "autor": "Mornarica SAD",
     "licenca": "javno dobro (PD-USGov)",
     "licencaUrl": ""
+  },
+  "operaciona-sala": {
+    "datoteka": "Ipswich Hospital operating theatre, Queensland, 2022 01.jpg",
+    "opis": "Operaciona sala (ilustracija; fotografija nije snimljena u bihaćkoj bolnici)",
+    "autor": "Kgbo",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sudijski-cekic": {
+    "datoteka": "Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+    "opis": "Sudijski čekić u sudnici (ilustracija)",
+    "autor": "Joe Gratz",
+    "licenca": "CC0 (javno dobro)",
+    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "kovanice-u-ruci": {
+    "datoteka": "Euro coins in hand.jpg",
+    "opis": "Kovanice u ruci (ilustracija)",
+    "autor": "Santeri Viinamäki",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "stubici-kovanica": {
+    "datoteka": "A pile of coins demonstrating the divergence of a harmonic series.jpg",
+    "opis": "Naslagane kovanice (ilustracija)",
+    "autor": "Aleksandr Berdnikov",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 }
