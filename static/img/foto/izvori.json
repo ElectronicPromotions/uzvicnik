@@ -1,0 +1,52 @@
+{
+  "_napomena": "Slobodne fotografije s Wikimedia Commonsa. GitHub akcija .github/workflows/slike.yml ih preuzima, reže na 16:9 i kompresuje u <id>-1200.jpg i <id>-640.jpg. Novu fotografiju dodaješ novim unosom ovdje.",
+  "predsjednistvo-bih": {
+    "datoteka": "Presidency building Sarajevo.jpg",
+    "opis": "Zgrada Predsjedništva BiH u Sarajevu, u kojoj je i sjedište Ustavnog suda BiH",
+    "autor": "Smooth O",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "palata-pravde-beograd": {
+    "datoteka": "Palata pravde Beograd.jpg",
+    "opis": "Palata pravde u Beogradu",
+    "autor": "Pisanija",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "gradska-vijecnica-mostar": {
+    "datoteka": "Mostar City Hall in daytime - Bosnia and Herzegovina-bs (2026).jpg",
+    "opis": "Gradska vijećnica u Mostaru",
+    "autor": "Minja Klarić",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "parlament-bih": {
+    "datoteka": "Sarajevo parlament 2007.jpg",
+    "opis": "Zgrada Parlamentarne skupštine BiH u Sarajevu (snimak iz 2007.)",
+    "autor": "Dingoa",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "skola-karlovac": {
+    "datoteka": "Osnovna škola Braća Seljan, Karlovac - zgrada.jpg",
+    "opis": "Osnovna škola „Braća Seljan“ u Karlovcu, kao primjer zgrade osnovne škole u Hrvatskoj",
+    "autor": "Silverije",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "una-bihac": {
+    "datoteka": "Una Beton, Bihac.jpg",
+    "opis": "Rijeka Una u Bihaću",
+    "autor": "Xzpx",
+    "licenca": "CC0 (javno dobro)",
+    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "skolski-brod-jadran": {
+    "datoteka": "Jadran saling ship.JPEG",
+    "opis": "Školski brod „Jadran“ kod Tivta",
+    "autor": "Mornarica SAD",
+    "licenca": "javno dobro (PD-USGov)",
+    "licencaUrl": ""
+  }
+}
