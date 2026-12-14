@@ -178,7 +178,7 @@ ${news.length ? '' : '<p class="demo">Portal u pripremi · prve objave redakcije
         <p class="kicker">Izdanje</p>
         <div class="mchips">${ed}</div>
         <p class="kicker">Portal</p>
-        <ul class="mgrid"><li><a href="${L('/najnovije')}">Sve vijesti</a></li><li><a href="${L('/kako-radimo')}">Kako radimo</a></li><li><a href="${L('/kontakt')}">Kontakt</a></li><li><a href="${L('/politika-privatnosti')}">Privatnost</a></li></ul>
+        <ul class="mgrid"><li><a href="${L('/najnovije')}">Sve vijesti</a></li><li><a href="${L('/kako-radimo')}">Kako radimo</a></li><li><a href="${L('/kontakt')}">Kontakt</a></li><li><a href="${L('/politika-privatnosti')}">Privatnost</a></li><li><a href="${L('/izvori-fotografija')}">Izvori fotografija</a></li></ul>
       </nav>
     </details>
   </div>
@@ -194,7 +194,7 @@ ${pg.body}
       <div><a href="${L('/')}"><img src="${A('/img/logo.svg')}" alt="UZVIČNIK!" width="300" height="60" loading="lazy"></a><p>Nezavisni informativni portal za Bosnu i Hercegovinu, Hrvatsku i Srbiju.</p></div>
       <div><h2 class="kicker">Rubrike</h2><ul>${RUB_ORDER.slice(0, 5).map(r => `<li><a href="${L('/' + r)}">${esc(RUB[r].n)}</a></li>`).join('')}</ul></div>
       <div><h2 class="kicker">Još</h2><ul>${RUB_ORDER.slice(5).map(r => `<li><a href="${L('/' + r)}">${esc(RUB[r].n)}</a></li>`).join('')}</ul></div>
-      <div><h2 class="kicker">Portal</h2><ul><li><a href="${L('/najnovije')}">Sve vijesti</a></li><li><a href="${L('/bih')}">Vijesti BiH</a></li><li><a href="${L('/hrvatska')}">Vijesti Hrvatska</a></li><li><a href="${L('/srbija')}">Vijesti Srbija</a></li><li><a href="${L('/kako-radimo')}">Kako radimo</a></li><li><a href="${L('/kontakt')}">Kontakt</a></li><li><a href="${L('/politika-privatnosti')}">Politika privatnosti</a></li></ul></div>
+      <div><h2 class="kicker">Portal</h2><ul><li><a href="${L('/najnovije')}">Sve vijesti</a></li><li><a href="${L('/bih')}">Vijesti BiH</a></li><li><a href="${L('/hrvatska')}">Vijesti Hrvatska</a></li><li><a href="${L('/srbija')}">Vijesti Srbija</a></li><li><a href="${L('/kako-radimo')}">Kako radimo</a></li><li><a href="${L('/kontakt')}">Kontakt</a></li><li><a href="${L('/politika-privatnosti')}">Politika privatnosti</a></li><li><a href="${L('/izvori-fotografija')}">Izvori fotografija</a></li></ul></div>
     </div>
     <div class="b"><span>© ${NOW.getFullYear()} UZVIČNIK! · uzvicnik.com</span><a href="${PREVIEW ? A('/rss.xml') : '/rss.xml'}">RSS</a></div>
   </div>
@@ -442,12 +442,47 @@ listPage({ key: 'najnovije', path: '/najnovije', h1: 'Sve vijesti', kicker: 'Naj
     og: '/img/og/privatnost.png', ld: [{ '@context': 'https://schema.org', '@type': 'WebPage', url: abs('/politika-privatnosti'), name: 'Politika privatnosti', inLanguage: SITE.jezik, isPartOf: { '@id': SITE.url + '/#web' } }, crumbLd(bc)], body, prio: '0.3', freq: 'yearly' });
 }
 
+/* izvori fotografija */
+{
+  const d = 0, { asset: A, link: L } = mk(d);
+  const bc = [['Naslovnica', '/'], ['Izvori fotografija', '/izvori-fotografija']];
+  const used = id => arts.filter(a => a.img === 'foto:' + id);
+  const rows = Object.entries(FOTO).filter(([id]) => !id.startsWith('_') && used(id).length).map(([id, f]) => {
+    const src = fotoLocal(id) ? A(`/img/foto/${id}-640.jpg`) : commonsUrl(f, 500);
+    const lic = f.licencaUrl ? `<a href="${f.licencaUrl}" rel="noopener license" target="_blank">${esc(f.licenca)}</a>` : esc(f.licenca);
+    return `<li class="fz"><figure class="fig"><img src="${src}" alt="${esc(f.opis)}" loading="lazy" decoding="async" width="640" height="360"></figure>
+      <div><h2 class="h4">${esc(f.opis)}</h2><dl class="fz-dl"><dt>Autor</dt><dd>${esc(f.autor)}</dd><dt>Izvor</dt><dd><a href="${commonsPage(f)}" rel="noopener" target="_blank">Wikimedia Commons: ${esc(f.datoteka)}</a></dd><dt>Licenca</dt><dd>${lic}</dd><dt>Izmjene</dt><dd>${/BY-SA/.test(f.licenca) ? 'Izrezano na 16:9 i smanjeno. Prerađena verzija dijeli se pod istom licencom.' : 'Izrezano na 16:9 i smanjeno.'}</dd><dt>Korišteno u</dt><dd>${used(id).map(a => `<a href="${L(artPath(a))}">${esc(a.h)}</a>`).join('<br>')}</dd></dl></div></li>`;
+  }).join('');
+  const body = `<div class="wrap">
+  ${crumbs(bc, L)}
+  <div class="kr">
+    <div>
+      <span class="kicker quiet">O portalu</span>
+      <h1 class="display" style="margin-top:10px">Izvori fotografija</h1>
+      <p class="lead" style="margin-top:16px">Na portalu UZVIČNIK! koristimo samo vlastite ilustracije i fotografije sa slobodnim licencama. Ne koristimo fotografije s događaja ni fotografije agencija bez dozvole. Ovdje su navedeni autor, izvor i licenca svake fotografije.</p>
+      <ul class="fz-list">${rows}</ul>
+      <div class="prose policy">
+        <h2 id="ilustracije">Ilustracije</h2><p>Ilustracije bez oznake autora autorsko su djelo redakcije UZVIČNIK!. Mogu se preuzeti uz navođenje izvora i link na portal.</p>
+        <h2 id="fontovi">Fontovi</h2><p>Portal koristi fontove Bitter i Fira Sans, objavljene pod licencom SIL Open Font License 1.1.</p>
+        <h2 id="prijava">Primjedbe</h2><p>Ako smatrate da je neka fotografija pogrešno označena ili da je koristimo bez prava, pišite na ${esc(SITE.email.kontakt)}. Provjerit ćemo i ispraviti ili ukloniti fotografiju.</p>
+      </div>
+    </div>
+    <aside class="rail" style="border:0;padding:0">${sideLinks(L, 'izvori-fotografija')}</aside>
+  </div>
+</div>`;
+  pages.push({ path: '/izvori-fotografija', file: 'izvori-fotografija.html', depth: d, cur: 'izvori-fotografija', title: 'Izvori fotografija i licence | UZVIČNIK!',
+    desc: 'Autori, izvori i licence fotografija na portalu UZVIČNIK!: slobodne fotografije s Wikimedia Commonsa i vlastite ilustracije redakcije.',
+    og: '/img/og/naslovna.png', ld: [{ '@context': 'https://schema.org', '@type': 'WebPage', url: abs('/izvori-fotografija'), name: 'Izvori fotografija', inLanguage: SITE.jezik, isPartOf: { '@id': SITE.url + '/#web' } }, crumbLd(bc)], body, prio: '0.3', freq: 'monthly' });
+}
+
 /* članci */
 for (const a of arts) {
   const d = 1, { asset: A, link: L } = mk(d);
   const p = artPath(a);
   const bc = [['Naslovnica', '/'], [RUB[a.r].n, '/' + a.r], [a.h, p]];
-  const izv = a.izv || [['Izvori', 'Vlastita provjera redakcije UZVIČNIK!']];
+  const izv = [...(a.izv || [['Izvori', 'Vlastita provjera redakcije UZVIČNIK!']])];
+  if (isFoto(a)) { const f = fotoOf(a); izv.push(['Fotografija', `${f.opis}. Autor: ${f.autor}. Izvor: Wikimedia Commons, ${commonsPage(f)}. Licenca: ${f.licenca}${f.licencaUrl ? ', ' + f.licencaUrl : ''}. ${/BY-SA/.test(f.licenca) ? 'Fotografija je izrezana na format 16:9 i smanjena; prerađena verzija dijeli se pod istom licencom.' : 'Fotografija je izrezana na format 16:9 i smanjena.'}`]); }
+  else if (a.img) izv.push(['Ilustracija', 'Autorsko djelo redakcije UZVIČNIK!.']);
   const rel = [...inRub(a.r).filter(x => x !== a), ...news.filter(x => x.r !== a.r && x !== a)].slice(0, 3);
   const body = `<div class="wrap">
   ${crumbs(bc.slice(0, 2).concat([[trim(a.h, 60), p]]), L)}
@@ -472,7 +507,7 @@ for (const a of arts) {
   const ldArt = { '@context': 'https://schema.org', '@type': a.l === 'komentar' ? 'OpinionNewsArticle' : a.l === 'analiza' ? 'AnalysisNewsArticle' : 'NewsArticle',
     '@id': abs(p) + '#clanak', mainEntityOfPage: abs(p), url: abs(p), headline: trim(a.h, 110), description: a.d, inLanguage: SITE.jezik,
     datePublished: iso(a.datum), dateModified: iso(a.azurirano || a.datum), articleSection: RUB[a.r].n, keywords: (a.tagovi || []).join(', ') || undefined,
-    image: [abs(ogOf(a))], isAccessibleForFree: true, wordCount: a.p.map(x => typeof x === 'string' ? x : (x.h2 || x.q || (x.ul || []).join(' ') || (x.t || []).flat().join(' '))).join(' ').split(/\s+/).length,
+    image: isFoto(a) && fotoLocal(a.img.slice(5)) ? [{ '@type': 'ImageObject', url: abs(ogOf(a)), contentUrl: abs(ogOf(a)), width: 1200, height: 675, caption: fotoOf(a).opis, creditText: fotoOf(a).autor + ' / Wikimedia Commons', creator: { '@type': 'Person', name: fotoOf(a).autor }, copyrightNotice: fotoOf(a).autor, ...(fotoOf(a).licencaUrl ? { license: fotoOf(a).licencaUrl } : {}), acquireLicensePage: commonsPage(fotoOf(a)) }] : [abs(ogOf(a))], isAccessibleForFree: true, wordCount: a.p.map(x => typeof x === 'string' ? x : (x.h2 || x.q || (x.ul || []).join(' ') || (x.t || []).flat().join(' '))).join(' ').split(/\s+/).length,
     author: { '@type': 'Organization', name: 'Redakcija UZVIČNIK!', url: SITE.url + '/' },
     publisher: { '@type': 'NewsMediaOrganization', '@id': SITE.url + '/#organizacija', name: SITE.name, logo: { '@type': 'ImageObject', url: SITE.url + '/img/icon-512.png' } },
     ...(a.mj ? { contentLocation: { '@type': 'Place', name: a.mj } } : {}) };

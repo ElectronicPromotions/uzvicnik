@@ -420,3 +420,13 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .src dd a{word-break:break-all}
 
 .lbl.nacrt{background:#FCE8E6;color:#8A1C14;border-color:#8A1C14}
+
+/* izvori fotografija */
+.fz-list{list-style:none;margin:28px 0 8px;padding:0}
+.fz{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:20px;padding:20px 0;border-top:1px solid var(--rule)}
+.fz .h4{margin:0 0 10px}
+.fz-dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:6px 12px;margin:0;font:400 14px/21px var(--sans)}
+.fz-dl dt{font-weight:600;color:var(--ink-muted)}
+.fz-dl dd{margin:0;word-break:break-word}
+.fz-dl a{text-decoration:underline;text-decoration-color:var(--link-line);text-underline-offset:2px}
+@media (max-width:760px){.fz{grid-template-columns:minmax(0,1fr);gap:12px}.fz-dl{grid-template-columns:96px minmax(0,1fr)}}
