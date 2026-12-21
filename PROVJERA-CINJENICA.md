@@ -26,3 +26,20 @@ Pravilo: ništa se ne objavljuje dok svaka tvrdnja nije potvrđena dokumentom, z
 - [ ] Da li je Vlada FBiH u međuvremenu dostavila izvještaj o izvršenju budžeta za 2025.
 
 Ako se nešto promijenilo, članak se dopunjuje i datum ažuriranja upisuje u polje `azurirano`.
+
+## Drugi krug, 21. 12. 2026. (autor: Ivan Rebac)
+
+| Članak | Primarni izvor | Šta provjeriti na dan objave |
+|---|---|---|
+| Vijeće ministara: od 115 do 495 dana | Vijeće ministara BiH, „Sazivi Vijeća ministara“; RSE 16. 12. 2026. | Da li je u međuvremenu predložen ili potvrđen predsjedavajući; ažurirati broj dana |
+| Minimalac 2027 | NN 124/2026; Sl. glasnik RS (Srbija) 75/2026; odluka Vlade RS (17. 12. 2026); Vlada FBiH | Odluka Vlade FBiH za 2027. (rok 31. 12.); upisati tačan iznos |
+| Poginuli u saobraćaju 2025 | BIHAMK, april 2026; DZS RH TRAN-2026-1-2; ABS (izjava, decembar 2025) | Konačni godišnji podatak ABS-a za Srbiju |
+| Pristup informacijama, vodič | ZOSPI BiH 61/23 i Vodič MP BiH; ZOSPI FBiH; zakoni Srbije i Hrvatske | Izmjene zakona |
+| Dug FBiH i euroobveznice | Federalno ministarstvo finansija, Bilten 44 (Q2 2026) | Da li je objavljen Q3 2026; ažurirati iznose |
+| Kako osnovati udruženje | Zakon o udruženjima i fondacijama FBiH 45/02; RS 52/01; MP BiH; Pravilnik 68/2018 | Iznosi taksi po registru |
+| PISA 2025 | NCVVO; OECD country notes; BHAS (preko Klix.ba) | — |
+| Medicinski kanabis | VM BiH 29. 12. 2025; MCP; izvještaji iz novembra 2026. | Da li je FBiH/RS/BD donio pravilnik |
+| ETIAS i EES | Evropska komisija (ETIAS, EES), Vijeće EU | Da li je objavljen datum početka ETIAS-a |
+| Komentar: PISA | kao PISA članak; RSE 2020. | — |
+
+Ispravke u toku provjere: „Delegacija EU u BiH“ zamijenjena tačnim izvorom (EEAS, stranica na bosanskom); uklonjena tvrdnja da je novo Predsjedništvo „tek biće izabrano“; za Srbiju naveden podatak ABS-a s kraja decembra 2025, uz napomenu da konačni broj može biti veći.
