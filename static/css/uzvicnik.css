@@ -51,6 +51,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 /* oznake */
 .lbl{display:inline-flex;align-items:center;gap:6px;font:600 11px/14px var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:3px 6px;border:1px solid transparent;white-space:nowrap}
 .lbl.analiza{border-color:var(--ink)}
+.lbl.vodic{background:var(--signal-soft);color:var(--ink);border-color:var(--signal)}
 .lbl.komentar{background:var(--paper-sunken);color:var(--ink);border-color:var(--ink);font-style:italic}
 .lbl.intervju{border-color:var(--ink-muted);color:var(--ink-muted)}
 .lbl.sponzor{background:var(--sponsor);color:var(--on-sponsor);border:1px dashed var(--on-sponsor)}

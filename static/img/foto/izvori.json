@@ -69,5 +69,75 @@
     "autor": "Aleksandr Berdnikov",
     "licenca": "CC BY-SA 4.0",
     "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "parlament-bih-2001": {
+    "datoteka": "Sarajevo parlament 2001.jpg",
+    "opis": "Zgrada Parlamentarne skupštine BiH u Sarajevu, u kojoj zasjeda i Vijeće ministara (snimak iz 2001.)",
+    "autor": "Kai Speck",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "kovanice-novcanik": {
+    "datoteka": "Euro coins in wallet.jpg",
+    "opis": "Kovanice u novčaniku (ilustracija)",
+    "autor": "Santeri Viinamäki",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "magistralni-put-zenica": {
+    "datoteka": "Zenica, magistrální silnice.jpg",
+    "opis": "Magistralni put kod Zenice",
+    "autor": "Aktron",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "arhiva-dokumenti": {
+    "datoteka": "CICR-ICRC-PublicArchives-HQ-WWII-files RomanDeckert09062020.jpg",
+    "opis": "Police s dokumentima u arhivu (ilustracija; arhiv Međunarodnog komiteta Crvenog krsta u Ženevi)",
+    "autor": "RomanDeckert",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "paternoster-square-london": {
+    "datoteka": "Paternoster Square in London.jpg",
+    "opis": "Paternoster Square u Londonu, gdje je sjedište Londonske berze",
+    "autor": "Ramón Cutanda López",
+    "licenca": "CC BY 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "pecat-dokumenti": {
+    "datoteka": "Czech office time stamp with inkpillow.jpg",
+    "opis": "Pečat i jastučić za pečat (ilustracija)",
+    "autor": "Jiří Sedláček (Frettie)",
+    "licenca": "CC BY 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "klupe-sala": {
+    "datoteka": "Rows of Desks in Lecture Theatre.jpg",
+    "opis": "Prazne klupe u predavaonici (ilustracija)",
+    "autor": "Paul The Writer",
+    "licenca": "CC0",
+    "licencaUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "medicinski-kanabis": {
+    "datoteka": "Blackberry medical cannabis.jpg",
+    "opis": "Medicinski kanabis u apotekarskom pakovanju (ilustracija; fotografija iz SAD-a)",
+    "autor": "Mjpresson",
+    "licenca": "CC BY-SA 3.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "granica-bajakovo": {
+    "datoteka": "Border crossing Bajakovo (1).jpg",
+    "opis": "Granični prijelaz Bajakovo na granici Hrvatske i Srbije, vanjskoj granici šengenskog prostora",
+    "autor": "Vasyatka1",
+    "licenca": "CC BY-SA 4.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "ucionica": {
+    "datoteka": "Classroom 142604.jpg",
+    "opis": "Učionica (ilustracija)",
+    "autor": "Bart Everson",
+    "licenca": "CC BY 2.0",
+    "licencaUrl": "https://creativecommons.org/licenses/by/2.0/"
   }
 }

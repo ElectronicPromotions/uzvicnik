@@ -10,7 +10,7 @@ const OUT = PREVIEW ? 'preview' : 'public';
 const NOW = new Date();
 const TZ = 'Europe/Zagreb';
 const RUB_ORDER = ['politika', 'drustvo', 'hronika', 'institucije', 'pod-lupom', 'nvo', 'obrazovanje', 'zdravstvo', 'region', 'misljenja'];
-const LBL = { analiza: 'Analiza', komentar: 'Komentar', intervju: 'Intervju', uzivo: 'Uživo' };
+const LBL = { analiza: 'Analiza', komentar: 'Komentar', intervju: 'Intervju', uzivo: 'Uživo', vodic: 'Vodič' };
 
 /* ---------- pomoćne ---------- */
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -291,7 +291,7 @@ ${uz ? `<div class="live"><div class="wrap"><span class="lbl uzivo">Uživo</span
 ${lu ? `<section class="lupa" aria-labelledby="s-lupa"><div class="wrap"><div class="hd"><h2 class="kicker band" id="s-lupa">Pod lupom</h2></div><div class="grid"><div><p class="display"><a href="${L(artPath(lu))}">${esc(lu.h)}</a></p><p class="lead">${esc(lu.d)}</p>${meta(lu)}<div class="more2"><a class="btn y" href="${L(artPath(lu))}">Pročitaj istraživanje</a><a class="btn o" href="${L('/pod-lupom')}">Sva istraživanja</a></div></div>${fig(lu, A)}</div></div></section>` : ''}
 <div class="wrap">
   <div class="sec cols">${NASLOVNA.kolone.map(col).join('')}</div>
-  ${mis.length ? `<section class="sec" aria-labelledby="s-mis"><div class="sech"><h2 class="kicker" id="s-mis">Mišljenja</h2><a class="more" href="${L('/misljenja')}">Svi komentari</a></div><div class="mis">${mis.map(a => `<article class="op"><span class="av" aria-hidden="true">U!</span><div class="heads"><span class="lbl komentar">Komentar</span></div>${T(a, L)}<p class="meta"><b>${esc(a.a)}</b></p></article>`).join('')}</div></section>` : ''}
+  ${mis.length ? `<section class="sec" aria-labelledby="s-mis"><div class="sech"><h2 class="kicker" id="s-mis">Mišljenja</h2><a class="more" href="${L('/misljenja')}">Svi komentari</a></div><div class="mis">${mis.map(a => `<article class="op"><span class="av" aria-hidden="true">${esc(a.a.split(/\s+/).map(w => w[0]).join("").slice(0, 2))}</span><div class="heads"><span class="lbl komentar">Komentar</span></div>${T(a, L)}<p class="meta"><b>${esc(a.a)}</b></p></article>`).join('')}</div></section>` : ''}
   <div class="sec cols c3">${NASLOVNA.kolone2.map(col).join('')}</div>
   ${newsletter(L)}
 </div>`;
@@ -498,7 +498,7 @@ for (const a of arts) {
       <aside class="src" aria-label="Izvori i provjera"><span class="kicker">Izvori i provjera</span><dl>${izv.map(([t, dd]) => `<dt>${esc(t)}</dt><dd>${linkify(dd)}</dd>`).join('')}</dl></aside>
       ${a.isp ? `<div class="corr" role="note"><span class="lbl ispravka">Ispravka</span><div><p>${esc(a.isp.txt)}</p><p class="meta">Ispravljeno ${fmt(a.isp.kad)}</p></div></div>` : ''}
       ${a.tagovi && a.tagovi.length ? `<p class="tags">${a.tagovi.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}
-      <p class="meta" style="margin-top:24px">Tekst je autorsko djelo redakcije UZVIČNIK!. Preuzimanje je dozvoljeno uz navođenje izvora i link na original.</p>
+      <p class="meta" style="margin-top:24px">Autor teksta: ${esc(a.a)}. Tekst je autorsko djelo objavljeno na portalu UZVIČNIK!. Preuzimanje je dozvoljeno uz navođenje autora, izvora i link na original.</p>
     </article>
     <aside class="rail" aria-label="Najnovije"><h2 class="kicker">Najnovije</h2><ol class="feed">${news.filter(x => x !== a).slice(0, 6).map(x => feedLi(x, L)).join('')}</ol></aside>
   </div>
@@ -508,7 +508,7 @@ for (const a of arts) {
     '@id': abs(p) + '#clanak', mainEntityOfPage: abs(p), url: abs(p), headline: trim(a.h, 110), description: a.d, inLanguage: SITE.jezik,
     datePublished: iso(a.datum), dateModified: iso(a.azurirano || a.datum), articleSection: RUB[a.r].n, keywords: (a.tagovi || []).join(', ') || undefined,
     image: isFoto(a) && fotoLocal(a.img.slice(5)) ? [{ '@type': 'ImageObject', url: abs(ogOf(a)), contentUrl: abs(ogOf(a)), width: 1200, height: 675, caption: fotoOf(a).opis, creditText: fotoOf(a).autor + ' / Wikimedia Commons', creator: { '@type': 'Person', name: fotoOf(a).autor }, copyrightNotice: fotoOf(a).autor, ...(fotoOf(a).licencaUrl ? { license: fotoOf(a).licencaUrl } : {}), acquireLicensePage: commonsPage(fotoOf(a)) }] : [abs(ogOf(a))], isAccessibleForFree: true, wordCount: a.p.map(x => typeof x === 'string' ? x : (x.h2 || x.q || (x.ul || []).join(' ') || (x.t || []).flat().join(' '))).join(' ').split(/\s+/).length,
-    author: { '@type': 'Organization', name: 'Redakcija UZVIČNIK!', url: SITE.url + '/' },
+    author: /^Redakcija/.test(a.a) ? { '@type': 'Organization', name: 'Redakcija UZVIČNIK!', url: SITE.url + '/' } : { '@type': 'Person', name: a.a },
     publisher: { '@type': 'NewsMediaOrganization', '@id': SITE.url + '/#organizacija', name: SITE.name, logo: { '@type': 'ImageObject', url: SITE.url + '/img/icon-512.png' } },
     ...(a.mj ? { contentLocation: { '@type': 'Place', name: a.mj } } : {}) };
   pages.push({ path: p, file: `${a.r}/${a.id}.html`, depth: d, cur: a.r, article: a, title: a.seo || `${trim(a.h, 70)} | UZVIČNIK!`, ogTitle: a.h, desc: trim(a.md || a.d, 160), kw: (a.tagovi || []).join(', '),

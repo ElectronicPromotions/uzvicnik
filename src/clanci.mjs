@@ -2,7 +2,7 @@
    javno dostupnih dokumenata, saopštenja i izvještaja drugih medija, koji su navedeni
    u okviru „Izvori i provjera“. Format je opisan u podaci.mjs. */
 
-const R = 'Redakcija UZVIČNIK!';
+const R = 'Ivan Rebac';
 
 export const CLANCI = [
 

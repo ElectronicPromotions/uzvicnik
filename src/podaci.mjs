@@ -67,16 +67,18 @@ export const IZD = {
      provjereno: true  ← postavlja SAMO urednik nakon pune provjere (PROVJERA-CINJENICA.md).
                          Bez ovoga članak se NE objavljuje na sajtu; vidi se samo u pregledu kao NACRT. }
    Članak dobija adresu /<rubrika>/<id>, npr. /politika/budzet-usvojen-bez-rasprave */
-export { CLANCI as ARTS } from './clanci.mjs';
+import { CLANCI } from './clanci.mjs';
+import { CLANCI2 } from './clanci2.mjs';
+export const ARTS = [...CLANCI2, ...CLANCI];
 
 /* Naslovnica: id-jevi članaka po pozicijama. Prazno = uzima najnovije. */
 export const NASLOVNA = {
   uzivo: null,
-  glavna: 'niksic-optuznica-vrhovni-sud-fbih-spengavanje-poskok',
-  ispod: ['hrvatska-crna-gora-osam-zahtjeva-brod-jadran-granica-eu', 'kantonalna-bolnica-bihac-anesteziolozi-odlazak-ljekara-usk', 'prijevremena-penzija-fbih-2027-uslovi-muskarci-zene'],
-  najcitanije: ['prijevremena-penzija-fbih-2027-uslovi-muskarci-zene', 'niksic-optuznica-vrhovni-sud-fbih-spengavanje-poskok', 'hrvatska-crna-gora-osam-zahtjeva-brod-jadran-granica-eu', 'beograd-uhapseni-rusi-kriptovalute-pranje-novca-272-miliona-eura', 'grantovi-nvo-bih-46-miliona-km-udruzenja-politika'],
+  glavna: 'minimalna-plata-2027-bih-srbija-hrvatska-poredjenje-iznosi',
+  ispod: ['vijece-ministara-bih-formiranje-vlasti-koliko-traje-poslije-izbora', 'etias-odgodjen-ees-granica-eu-sta-trebaju-znati-gradjani-bih-srbije', 'medicinski-kanabis-bih-godinu-dana-nakon-odluke-pacijenti-cekaju'],
+  najcitanije: ['minimalna-plata-2027-bih-srbija-hrvatska-poredjenje-iznosi', 'poginuli-u-saobracaju-2025-bih-288-hrvatska-srbija-poredjenje', 'prijevremena-penzija-fbih-2027-uslovi-muskarci-zene', 'pisa-2025-rezultati-hrvatska-srbija-crna-gora-bih-nije-ucestvovala', 'niksic-optuznica-vrhovni-sud-fbih-spengavanje-poskok'],
   politika: [],
-  lupa: 'revizija-fbih-negativno-misljenje-971-preporuka-javni-novac',
+  lupa: 'dug-federacije-bih-euroobveznice-800-miliona-eura-otplata-2030-2031',
   kolone: ['drustvo', 'institucije', 'hronika', 'region'],
   kolone2: ['obrazovanje', 'zdravstvo', 'nvo'],
   teme: [] // [['Naziv teme', '/putanja'], ...]
