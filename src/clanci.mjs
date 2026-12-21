@@ -254,7 +254,7 @@ export const CLANCI = [
     'Obrazac je bio na javnom savjetovanju na portalu e-Savjetovanja od 2. do 17. novembra 2026, a Ministarstvo je nakon toga objavilo izvješće o provedenom savjetovanju.',
     { h2: 'Isti plan kao prošle godine' },
     'Na listi za 2027. tri su propisa: izmjene Zakona o osiguravanju kvalitete u visokom obrazovanju i znanosti, te dva nova školska zakona. Prema srednja.hr, to je ista lista kakva je bila planirana i za 2026, jer posao predviđen za ovu godinu nije završen. Oba školska zakona zaista su bila navedena i u Obrascu zakonodavnih aktivnosti za 2026, koji je bio na javnom savjetovanju od 14. do 29. oktobra 2025. Godinu kasnije, isti zakoni ponovo su na listi planova. Novi školski zakoni tako se pomjeraju već nekoliko puta.',
-    { h2: 'Zakon iz 2008. mijenjan 15 puta' },
+    { h2: 'Zakon iz 2008. mijenjan 17 puta' },
     'Važeći Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi objavljen je u Narodnim novinama 87/2008, a do danas je 17 puta mijenjan, dopunjavan ili ispravljan, posljednji put krajem 2023. Potpuno novi zakon najavljen je 2022, uoči uvođenja cjelodnevne škole, a rad na njemu tada je pomjeren za 2023. Ni te godine zakon nije stigao u proceduru. Iste 2022. donesen je novi Zakon o visokom obrazovanju i znanstvenoj djelatnosti, koji je već jednom izmijenjen ove godine.',
     { h2: 'Zašto je to važno roditeljima i učenicima' },
     'Bez novog zakona promjene u školama nastavljaju se kroz izmjene starog teksta i podzakonske akte. To se odnosi i na cjelodnevnu školu, zbog koje je novi zakon i najavljen 2022.'
