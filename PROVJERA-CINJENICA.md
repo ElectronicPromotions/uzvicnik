@@ -43,3 +43,18 @@ Ako se nešto promijenilo, članak se dopunjuje i datum ažuriranja upisuje u po
 | Komentar: PISA | kao PISA članak; RSE 2020. | — |
 
 Ispravke u toku provjere: „Delegacija EU u BiH“ zamijenjena tačnim izvorom (EEAS, stranica na bosanskom); uklonjena tvrdnja da je novo Predsjedništvo „tek biće izabrano“; za Srbiju naveden podatak ABS-a s kraja decembra 2025, uz napomenu da konačni broj može biti veći.
+
+## Treći krug, 24. 12. 2026.
+
+Deset članaka, potpis Ivan Rebac. Svaka brojka i tvrdnja provjerena u izvorima navedenim u „Izvori i provjera“ svakog članka; vlastiti izračuni označeni.
+
+- Šoškić: izbor (Beta, Al Jazeera, Studio B, Nezavisne), bodovi 144 + 133 = 277, rok 15. 2. 2027. (Beta), biografija (Beta). Formalno je kandidat, mandatara predlaže predsjednik Republike.
+- Gorivo: cijene nafta.hr 19. 12. (3,41 / 2,80 KM), 14. 12. (Cazin/Konjic), oktobar 2025. (2,34 KM); akcize i putarina iz Zakona (SG BiH 91/17); status prijedloga iz marta naveden samo prema KPMG-u iz maja.
+- Barič: 16 žrtava (Štab), 17 nakon smrti pacijenta (Index, KBC Zemun), još 4 slučaja u provjeri (Dačić); 198 / 2.240 kuća (Čaušić, 021). Tvrdnje NYT jasno označene kao nepotvrđene, uz demanti Moskve i britanske rezerve.
+- Vučević / Šapić: pritvor do 30 dana 22. 12. (N1, 021, B92), žalbe VJT i odbrane; Šapić: prijava Agencije (BIRN/N1, 19. 11.), optužni prijedlog Trećeg OJT (N1). Imena privatnih osumnjičenih i oštećene odbornice nisu objavljena.
+- MUP KS: Klix 23. 12. (3,95 mil. KM, rok 28. 1. 2027), N1/Oslobođenje (septembar, 13 vozila; poništenje 6. 11.), Danas (2024.).
+- Poljoprivrednici: saopćenje 19. 12. (Biznis.ba, RTV USK), Buka/Agroklub 22. 12. (2,5 mil. l, rok sredina januara, Orašje, 632/200/20), RSE 2022.
+- esDnevnik: saopćenje MUP-a 23. 12. (021, Nova, Beogradske vesti). Maloljetnik ni na koji način nije identifikovan.
+- H5N1: HAPIH 22. 12., Index, Glas Slavonije, SiB (zone); 2024. Dnevnik.hr/Hina; zabrana izvoza BiH N1 (23. 3.) i B92/RTRS (15. 7.).
+- Hrvatska: Novi list/Hina, Tportal (22. 12.), Index (proračun 1. 12.).
+- Fotografije: korištene već licencirane fotografije iz izvori.json (Commons, s navedenim autorima i licencama). Nove fotografije nisu dodavane jer Commons trenutno nije bio dostupan za provjeru licenci.

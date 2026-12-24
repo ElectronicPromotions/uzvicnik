@@ -69,16 +69,17 @@ export const IZD = {
    Članak dobija adresu /<rubrika>/<id>, npr. /politika/budzet-usvojen-bez-rasprave */
 import { CLANCI } from './clanci.mjs';
 import { CLANCI2 } from './clanci2.mjs';
-export const ARTS = [...CLANCI2, ...CLANCI];
+import { CLANCI3 } from './clanci3.mjs';
+export const ARTS = [...CLANCI3, ...CLANCI2, ...CLANCI];
 
 /* Naslovnica: id-jevi članaka po pozicijama. Prazno = uzima najnovije. */
 export const NASLOVNA = {
   uzivo: null,
-  glavna: 'minimalna-plata-2027-bih-srbija-hrvatska-poredjenje-iznosi',
-  ispod: ['vijece-ministara-bih-formiranje-vlasti-koliko-traje-poslije-izbora', 'etias-odgodjen-ees-granica-eu-sta-trebaju-znati-gradjani-bih-srbije', 'medicinski-kanabis-bih-godinu-dana-nakon-odluke-pacijenti-cekaju'],
-  najcitanije: ['minimalna-plata-2027-bih-srbija-hrvatska-poredjenje-iznosi', 'poginuli-u-saobracaju-2025-bih-288-hrvatska-srbija-poredjenje', 'prijevremena-penzija-fbih-2027-uslovi-muskarci-zene', 'pisa-2025-rezultati-hrvatska-srbija-crna-gora-bih-nije-ucestvovala', 'niksic-optuznica-vrhovni-sud-fbih-spengavanje-poskok'],
+  glavna: 'cijena-dizela-bih-koliko-ide-drzavi-akcize-pdv-po-litru',
+  ispod: ['dejan-soskic-kandidat-za-mandatara-srbija-rok-za-vladu-15-februar', 'baric-eksplozija-prva-iskra-steta-kuce-zrtve-istraga-stanje', 'udruzenje-poljoprivrednika-fbih-dizel-robne-rezerve-blokada-orasje'],
+  najcitanije: ['cijena-dizela-bih-koliko-ide-drzavi-akcize-pdv-po-litru', 'minimalna-plata-2027-bih-srbija-hrvatska-poredjenje-iznosi', 'vucevic-pritvor-sapic-prijava-imovina-sta-tvrde-tuzilastva', 'esdnevnik-upad-maloljetnik-novi-sad-sta-znaci-za-ucenike-roditelje', 'pticja-gripa-h5n1-brodski-stupnik-zone-sta-znaci-za-bih'],
   politika: [],
-  lupa: 'dug-federacije-bih-euroobveznice-800-miliona-eura-otplata-2030-2031',
+  lupa: 'mup-kantona-sarajevo-oklopna-vozila-tender-395-miliona-km',
   kolone: ['drustvo', 'institucije', 'hronika', 'region'],
   kolone2: ['obrazovanje', 'zdravstvo', 'nvo'],
   teme: [] // [['Naziv teme', '/putanja'], ...]
